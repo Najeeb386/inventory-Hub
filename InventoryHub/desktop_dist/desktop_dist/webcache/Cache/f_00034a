@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="robots" content="noindex">
+<title>Database schema: japansolarfinal - 127.0.0.1:3307 - Adminer</title>
+<link rel="stylesheet" type="text/css" href="db_manager.php?file=default.css&amp;version=4.8.1">
+<script src='db_manager.php?file=functions.js&amp;version=4.8.1' nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY="></script>
+<link rel="shortcut icon" type="image/x-icon" href="db_manager.php?file=favicon.ico&amp;version=4.8.1">
+<link rel="apple-touch-icon" href="db_manager.php?file=favicon.ico&amp;version=4.8.1">
+
+<body class="ltr nojs">
+<script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">
+mixin(document.body, {onkeydown: bodyKeydown, onclick: bodyClick});
+document.body.className = document.body.className.replace(/ nojs/, ' js');
+var offlineMessage = 'You are offline.';
+var thousandsSeparator = ',';
+</script>
+
+<div id="help" class="jush-sql jsonly hidden"></div>
+<script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">mixin(qs('#help'), {onmouseover: function () { helpOpen = 1; }, onmouseout: helpMouseout});</script>
+
+<div id="content">
+<p id="breadcrumb"><a href="db_manager.php?server=127.0.0.1%3A3307">MySQL</a> &raquo; <a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root' accesskey='1' title='Alt+Shift+1'>127.0.0.1:3307</a> &raquo; <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal">japansolarfinal</a> &raquo; Database schema
+<h2>Database schema: japansolarfinal</h2>
+<div id='ajaxstatus' class='jsonly hidden'></div>
+<div id="schema" style="height: 325em;">
+<script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">
+qs('#schema').onselectstart = function () { return false; };
+var tablePos = {
+};
+var em = qs('#schema').offsetHeight / 325;
+document.onmousemove = schemaMousemove;
+document.onmouseup = partialArg(schemaMouseup, 'japansolarfinal');
+</script>
+<div class='table' style='top: 0em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=admin"><b>admin</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span class='char' title="varchar(50)">username</span><br><span class='char' title="varchar(50)">email</span><br><span class='char' title="varchar(50)">password</span><br><span class='date' title="timestamp">careted_at</span><br><span class='char' title="varchar(255) NULL">business_name</span><br><span class='char' title="varchar(255) NULL">logo</span><br><span class='char' title="varchar(50) NULL">contact_number</span><br><span class='char' title="text NULL">address</span>
+</div>
+<div class='table' style='top: 13.75em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=category"><b>category</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span class='char' title="varchar(50)">name</span><br><span title="int(11) NULL">no_of_products</span><br><span class='date' title="timestamp">created_at</span>
+</div>
+<div class='table' style='top: 21.25em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=claims"><b>claims</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span class='char' title="varchar(50) NULL">invoice_no</span><br><span class='char' title="varchar(100)">customer_name</span><br><span class='char' title="varchar(100)">brand</span><br><span class='date' title="date">claim_date</span><br><span class='date' title="timestamp">created_at</span><br><span class='char' title="varchar(100) NULL">code</span><br><span class='char' title="varchar(20) NULL">status</span>
+<div class='references' title='claim_items' id='refd-1-0' style='left: -1em; top: 1.25em; height: 1.25em; background: url(db_manager.php?file=arrow.gif) no-repeat right center;&amp;version=4.8.1'><div style='height: .5em; border-bottom: 1px solid Gray; width: 1em;'></div></div>
+</div>
+<div class='table' style='top: 33.75em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=claim_items"><b>claim_items</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11)">claim_id</span><br><span class='char' title="varchar(255)">product_name</span><br><span title="int(11)">quantity</span><br><span class='char' title="varchar(50) NULL">status</span>
+<div class='references' title='claims' id='refs-1-0' style='left: -1em; top: 2.5em; padding-top: .5em;'><div style='border-top: 1px solid Gray; width: 1em;'></div></div>
+</div>
+<div class='table' style='top: 42.5em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=ledger"><b>ledger</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11)">account_id</span><br><span class='char' title="varchar(100)">account_type</span><br><span class='char' title="varchar(50) NULL">transaction_type</span><br><span title="decimal(10,2) NULL">debit</span><br><span title="decimal(10,2) NULL">credit</span><br><span class='char' title="varchar(255) NULL">description</span><br><span title="int(11) NULL">related_id</span><br><span class='enum' title="enum(&#039;active&#039;,&#039;adjusted&#039;,&#039;cancelled&#039;) NULL">status</span><br><span class='date' title="timestamp">created_at</span>
+</div>
+<div class='table' style='top: 57.5em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=products"><b>products</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span class='char' title="varchar(150)">name</span><br><span class='char' title="varchar(100)">brand</span><br><span class='char' title="varchar(50)">category</span><br><span title="int(11) NULL">stock</span><br><span class='char' title="varchar(50) NULL">unit</span><br><span title="decimal(10,2) NULL">cost_price</span><br><span title="decimal(10,2) NULL">sell_price</span><br><span title="decimal(10,2) NULL">profit</span><br><span class='char' title="varchar(50) NULL">status</span><br><span title="int(11) NULL">supplier</span><br><span class='date' title="date NULL">expiry_date</span><br><span class='char' title="varchar(500) NULL">warranty</span><br><span class='date' title="timestamp">created_at</span>
+<div class='references' title='returns' id='refd-1.4-0' style='left: -1.4em; top: 1.25em; height: 1.25em; background: url(db_manager.php?file=arrow.gif) no-repeat right center;&amp;version=4.8.1'><div style='height: .5em; border-bottom: 1px solid Gray; width: 1.4em;'></div></div>
+</div>
+<div class='table' style='top: 77.5em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchases"><b>purchases</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11)">supplier_id</span><br><span class='date' title="date">purchase_date</span><br><span title="decimal(10,2)">total_amount</span><br><span title="decimal(10,2)">paid_amount</span><br><span title="decimal(10,2)">balance</span><br><span class='char' title="varchar(50) NULL">delivery_status</span><br><span class='date' title="date NULL">delivery_date</span><br><span class='date' title="timestamp">created_at</span>
+<div class='references' title='purchase_items' id='refd-1.1-0' style='left: -1.1em; top: 1.25em; height: 1.25em; background: url(db_manager.php?file=arrow.gif) no-repeat right center;&amp;version=4.8.1'><div style='height: .5em; border-bottom: 1px solid Gray; width: 1.1em;'></div></div>
+<div class='references' title='purchase_payments' id='refd-1.2-0' style='left: -1.2em; top: 1.25em; height: 1.25em; background: url(db_manager.php?file=arrow.gif) no-repeat right center;&amp;version=4.8.1'><div style='height: .5em; border-bottom: 1px solid Gray; width: 1.2em;'></div></div>
+</div>
+<div class='table' style='top: 91.25em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_items"><b>purchase_items</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11)">purchase_id</span><br><span title="int(11) NULL">product_id</span><br><span class='char' title="varchar(255) NULL">product_name</span><br><span class='char' title="varchar(100)">brand</span><br><span title="int(11)">quantity</span><br><span title="decimal(10,2)">unit_price</span><br><span title="decimal(10,2)">total_price</span><br><span class='char' title="varchar(100)">delivery_status</span>
+<div class='references' title='purchases' id='refs-1.1-0' style='left: -1.1em; top: 2.5em; padding-top: .5em;'><div style='border-top: 1px solid Gray; width: 1.1em;'></div></div>
+</div>
+<div class='table' style='top: 105em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_old"><b>purchase_old</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span class='char' title="varchar(100)">supplier_name</span><br><span class='date' title="date">date</span><br><span class='char' title="varchar(100)">product</span><br><span title="int(11)">Quantity</span><br><span title="decimal(10,2)">peice_cost</span><br><span title="decimal(10,2)">total_amount</span><br><span class='char' title="varchar(50) NULL">payment_method</span><br><span class='char' title="varchar(50) NULL">payment_status</span><br><span class='char' title="varchar(50) NULL">delivery_status</span><br><span class='date' title="date NULL">delivery_date</span><br><span class='date' title="timestamp">careted_at</span>
+</div>
+<div class='table' style='top: 122.5em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_payments"><b>purchase_payments</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11)">purchase_id</span><br><span class='date' title="date">payment_date</span><br><span title="decimal(10,2)">amount</span><br><span class='char' title="varchar(50) NULL">payment_method</span>
+<div class='references' title='purchases' id='refs-1.2-0' style='left: -1.2em; top: 2.5em; padding-top: .5em;'><div style='border-top: 1px solid Gray; width: 1.2em;'></div></div>
+</div>
+<div class='table' style='top: 131.25em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_returns"><b>purchase_returns</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11)">purchase_id</span><br><span title="int(11)">purchase_item_id</span><br><span title="int(11) NULL">product_id</span><br><span title="decimal(14,2) NULL">quantity</span><br><span class='char' title="text NULL">reason</span><br><span class='date' title="datetime NULL">created_at</span><br><span title="decimal(14,2) NULL">unit_price</span><br><span title="decimal(14,2) NULL">line_total</span><br><span class='date' title="datetime NULL">return_date</span><br><span class='char' title="varchar(255) NULL">processed_by</span>
+</div>
+<div class='table' style='top: 147.5em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_return_payments"><b>purchase_return_payments</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11)">purchase_id</span><br><span title="decimal(14,2) NULL">amount</span><br><span class='char' title="varchar(100) NULL">method</span><br><span class='date' title="datetime NULL">created_at</span>
+</div>
+<div class='table' style='top: 156.25em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=quotations"><b>quotations</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11) NULL">customer_id</span><br><span class='char' title="varchar(255) NULL">customer_name</span><br><span class='char' title="varchar(50) NULL">phone_no</span><br><span title="decimal(14,2) NULL">total_amount</span><br><span title="decimal(14,2) NULL">discount</span><br><span title="decimal(14,2) NULL">paid_amount</span><br><span title="decimal(14,2) NULL">balance</span><br><span class='char' title="varchar(100) NULL">payment_method</span><br><span title="decimal(14,2) NULL">grand_total</span><br><span class='date' title="datetime NULL">created_at</span>
+<div class='references' title='quotation_items' id='refd-1.3-0' style='left: -1.3em; top: 1.25em; height: 1.25em; background: url(db_manager.php?file=arrow.gif) no-repeat right center;&amp;version=4.8.1'><div style='height: .5em; border-bottom: 1px solid Gray; width: 1.3em;'></div></div>
+</div>
+<div class='table' style='top: 172.5em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=quotation_items"><b>quotation_items</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11)">quotation_id</span><br><span title="int(11) NULL">product_id</span><br><span class='char' title="varchar(255) NULL">product_name</span><br><span class='char' title="varchar(100) NULL">brand</span><br><span title="int(11) NULL">quantity</span><br><span title="decimal(14,2) NULL">price</span><br><span title="decimal(14,2) NULL">total_price</span>
+<div class='references' title='quotations' id='refs-1.3-0' style='left: -1.3em; top: 2.5em; padding-top: .5em;'><div style='border-top: 1px solid Gray; width: 1.3em;'></div></div>
+</div>
+<div class='table' style='top: 185em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=returns"><b>returns</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11)">product_id</span><br><span title="int(11) NULL">sales_id</span><br><span title="int(11) NULL">quantity</span><br><span title="int(11)">price</span><br><span title="int(11)">total_amount</span><br><span class='char' title="text NULL">reason</span><br><span class='date' title="timestamp">return_date</span><br><span class='date' title="timestamp">created_at</span>
+<div class='references' title='products' id='refs-1.4-0' style='left: -1.4em; top: 2.5em; padding-top: .5em;'><div style='border-top: 1px solid Gray; width: 1.4em;'></div></div>
+<div class='references' title='sales' id='refs-1.5-0' style='left: -1.5em; top: 3.75em; padding-top: .5em;'><div style='border-top: 1px solid Gray; width: 1.5em;'></div></div>
+</div>
+<div class='table' style='top: 198.75em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=sales"><b>sales</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11) NULL">customer_id</span><br><span class='char' title="varchar(255) NULL">customer_name</span><br><span class='char' title="varchar(50)">phone_no</span><br><span title="double">total_amount</span><br><span title="int(11)">discount</span><br><span title="double">paid_amount</span><br><span class='char' title="varchar(50)">payment_method</span><br><span class='date' title="datetime NULL">sale_date</span><br><span title="decimal(10,2)">grand_total</span><br><span class='date' title="date NULL">payment_due_date</span><br><span class='date' title="timestamp">created_at</span>
+<div class='references' title='returns' id='refd-1.5-0' style='left: -1.5em; top: 1.25em; height: 1.25em; background: url(db_manager.php?file=arrow.gif) no-repeat right center;&amp;version=4.8.1'><div style='height: .5em; border-bottom: 1px solid Gray; width: 1.5em;'></div></div>
+<div class='references' title='sale_items' id='refd-1.6-0' style='left: -1.6em; top: 1.25em; height: 1.25em; background: url(db_manager.php?file=arrow.gif) no-repeat right center;&amp;version=4.8.1'><div style='height: .5em; border-bottom: 1px solid Gray; width: 1.6em;'></div></div>
+</div>
+<div class='table' style='top: 216.25em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=sale_items"><b>sale_items</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11) NULL">sale_id</span><br><span title="int(11) NULL">product_id</span><br><span class='char' title="varchar(255) NULL">product_name</span><br><span class='char' title="varchar(100)">brand</span><br><span title="decimal(10,2) NULL">price</span><br><span title="int(11) NULL">quantity</span><br><span title="decimal(10,0) NULL">discount</span><br><span title="decimal(10,2) NULL">total_price</span>
+<div class='references' title='sales' id='refs-1.6-0' style='left: -1.6em; top: 2.5em; padding-top: .5em;'><div style='border-top: 1px solid Gray; width: 1.6em;'></div></div>
+</div>
+<div class='table' style='top: 230em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=sale_item_codes"><b>sale_item_codes</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11)">sale_item_id</span><br><span title="int(11)">sale_id</span><br><span title="int(11) NULL">product_id</span><br><span class='char' title="varchar(255)">code</span>
+</div>
+<div class='table' style='top: 238.75em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_products"><b>scraped_products</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span class='char' title="varchar(255)">name</span><br><span class='char' title="varchar(255) NULL">brand</span><br><span title="decimal(10,2) NULL">weight</span><br><span title="int(11) NULL">stock</span><br><span title="decimal(10,2) NULL">cost_price</span><br><span title="decimal(10,2) NULL">sell_price</span><br><span class='char' title="text NULL">description</span><br><span class='date' title="timestamp">created_at</span>
+</div>
+<div class='table' style='top: 252.5em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_purchases"><b>scraped_purchases</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span class='char' title="varchar(255) NULL">supplier_name</span><br><span class='date' title="date NULL">purchase_date</span><br><span title="decimal(10,2) NULL">total_amount</span><br><span title="decimal(10,2) NULL">paid_amount</span><br><span title="decimal(10,2) NULL">balance</span><br><span class='date' title="timestamp">created_at</span>
+</div>
+<div class='table' style='top: 263.75em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_purchase_items"><b>scraped_purchase_items</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11) NULL">sale_id</span><br><span title="int(11)">purchase_id</span><br><span class='char' title="varchar(255)">product_name</span><br><span title="int(11)">quantity</span><br><span title="decimal(10,2) NULL">weight</span><br><span title="decimal(10,2)">price</span><br><span title="decimal(10,2)">total</span>
+</div>
+<div class='table' style='top: 276.25em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_sales"><b>scraped_sales</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span class='char' title="varchar(255) NULL">customer_name</span><br><span class='date' title="date NULL">sale_date</span><br><span title="decimal(10,2) NULL">total_amount</span><br><span title="decimal(10,2) NULL">discount</span><br><span title="decimal(10,2) NULL">paid_amount</span><br><span title="decimal(10,2) NULL">balance</span><br><span class='date' title="timestamp">created_at</span>
+</div>
+<div class='table' style='top: 288.75em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_sale_items"><b>scraped_sale_items</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span title="int(11)">sale_id</span><br><span class='char' title="varchar(255)">product_name</span><br><span title="int(11)">quantity</span><br><span title="decimal(10,2) NULL">weight</span><br><span title="decimal(10,2)">price</span><br><span title="decimal(10,2)">total</span>
+</div>
+<div class='table' style='top: 300em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=staff"><b>staff</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span class='char' title="varchar(100)">username</span><br><span class='char' title="varchar(100)">email</span><br><span class='char' title="varchar(20) NULL">phone</span><br><span class='char' title="varchar(50) NULL">role</span><br><span class='char' title="varchar(50)">Status</span><br><span class='char' title="varchar(255)">password</span><br><span class='date' title="timestamp">created_at</span>
+</div>
+<div class='table' style='top: 312.5em; left: 0em;'><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=suppliers"><b>suppliers</b></a><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('div').onmousedown = schemaMousedown;</script>
+<br><i><span title="int(11)">id</span></i><br><span class='char' title="varchar(150)">name</span><br><span class='char' title="varchar(50)">type</span><br><span class='char' title="varchar(20) NULL">contact_no</span><br><span class='char' title="varchar(100) NULL">email</span><br><span class='char' title="varchar(50) NULL">status</span><br><span class='char' title="text NULL">address</span><br><span class='date' title="timestamp">created_at</span>
+</div>
+<div class='references' id='refl-1' style='left: -1em; top: 22.5em; padding: .5em 0;'><div style='border-right: 1px solid Gray; margin-top: 1px; height: 13.75em;'></div></div>
+<div class='references' id='refl-1.1' style='left: -1.1em; top: 78.75em; padding: .5em 0;'><div style='border-right: 1px solid Gray; margin-top: 1px; height: 15em;'></div></div>
+<div class='references' id='refl-1.2' style='left: -1.2em; top: 78.75em; padding: .5em 0;'><div style='border-right: 1px solid Gray; margin-top: 1px; height: 46.25em;'></div></div>
+<div class='references' id='refl-1.3' style='left: -1.3em; top: 157.5em; padding: .5em 0;'><div style='border-right: 1px solid Gray; margin-top: 1px; height: 17.5em;'></div></div>
+<div class='references' id='refl-1.4' style='left: -1.4em; top: 58.75em; padding: .5em 0;'><div style='border-right: 1px solid Gray; margin-top: 1px; height: 128.75em;'></div></div>
+<div class='references' id='refl-1.5' style='left: -1.5em; top: 188.75em; padding: .5em 0;'><div style='border-right: 1px solid Gray; margin-top: 1px; height: 11.25em;'></div></div>
+<div class='references' id='refl-1.6' style='left: -1.6em; top: 200em; padding: .5em 0;'><div style='border-right: 1px solid Gray; margin-top: 1px; height: 18.75em;'></div></div>
+</div>
+<p class="links"><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;schema=" id="schema-link">Permanent link</a>
+</div>
+
+<form action='' method='post'>
+<div id='lang'>Language: <select name='lang'><option value="en" selected>English<option value="ar">العربية<option value="bg">Български<option value="bn">বাংলা<option value="bs">Bosanski<option value="ca">Català<option value="cs">Čeština<option value="da">Dansk<option value="de">Deutsch<option value="el">Ελληνικά<option value="es">Español<option value="et">Eesti<option value="fa">فارسی<option value="fi">Suomi<option value="fr">Français<option value="gl">Galego<option value="he">עברית<option value="hu">Magyar<option value="id">Bahasa Indonesia<option value="it">Italiano<option value="ja">日本語<option value="ka">ქართული<option value="ko">한국어<option value="lt">Lietuvių<option value="ms">Bahasa Melayu<option value="nl">Nederlands<option value="no">Norsk<option value="pl">Polski<option value="pt">Português<option value="pt-br">Português (Brazil)<option value="ro">Limba Română<option value="ru">Русский<option value="sk">Slovenčina<option value="sl">Slovenski<option value="sr">Српски<option value="sv">Svenska<option value="ta">த‌மிழ்<option value="th">ภาษาไทย<option value="tr">Türkçe<option value="uk">Українська<option value="vi">Tiếng Việt<option value="zh">简体中文<option value="zh-tw">繁體中文</select><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">qsl('select').onchange = function () { this.form.submit(); };</script> <input type='submit' value='Use' class='hidden'>
+<input type='hidden' name='token' value='980206:801273'>
+</div>
+</form>
+<form action="" method="post">
+<p class="logout">
+<input type="submit" name="logout" value="Logout" id="logout">
+<input type="hidden" name="token" value="449657:266606">
+</p>
+</form>
+<div id="menu">
+<h1>
+<a href='https://www.adminer.org/' target="_blank" rel="noreferrer noopener" id='h1'>Adminer</a> <span class="version">4.8.1</span>
+<a href="https://www.adminer.org/#download" target="_blank" rel="noreferrer noopener" id="version">5.4.1</a>
+</h1>
+<script src='db_manager.php?file=jush.js&amp;version=4.8.1' nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY="></script>
+<script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">
+var jushLinks = { sql: [ 'db_manager.php?server=127.0.0.1%3A3307&username=root&db=japansolarfinal&table=$&', /\b(admin|category|claims|claim_items|ledger|products|purchases|purchase_items|purchase_old|purchase_payments|purchase_returns|purchase_return_payments|quotations|quotation_items|returns|sales|sale_items|sale_item_codes|scraped_products|scraped_purchases|scraped_purchase_items|scraped_sales|scraped_sale_items|staff|suppliers)\b/g ] };
+jushLinks.bac = jushLinks.sql;
+jushLinks.bra = jushLinks.sql;
+jushLinks.sqlite_quo = jushLinks.sql;
+jushLinks.mssql_bra = jushLinks.sql;
+bodyLoad('5.5', true);
+</script>
+<form action="">
+<p id="dbs">
+<input type="hidden" name="server" value="127.0.0.1:3307"><input type="hidden" name="username" value="root"><span title='database'>DB</span>: <select name='db'><option value=""><option>information_schema<option selected>japansolarfinal<option>mysql<option>performance_schema<option>phpmyadmin<option>test</select><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">mixin(qsl('select'), {onmousedown: dbMouseDown, onchange: dbChange});</script>
+<input type='submit' value='Use' class='hidden'>
+<input type='hidden' name='schema' value=''></p></form>
+<p class='links'><a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;sql='>SQL command</a>
+<a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;import='>Import</a>
+<a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;dump=' id='dump'>Export</a>
+<a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;create=">Create table</a>
+<ul id='tables'><script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">mixin(qs('#tables'), {onmouseover: menuOver, onmouseout: menuOut});</script>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=admin" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=admin" class='structure' title='Show structure'>admin</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=category" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=category" class='structure' title='Show structure'>category</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=claims" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=claims" class='structure' title='Show structure'>claims</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=claim_items" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=claim_items" class='structure' title='Show structure'>claim_items</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=ledger" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=ledger" class='structure' title='Show structure'>ledger</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=products" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=products" class='structure' title='Show structure'>products</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=purchases" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchases" class='structure' title='Show structure'>purchases</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=purchase_items" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_items" class='structure' title='Show structure'>purchase_items</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=purchase_old" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_old" class='structure' title='Show structure'>purchase_old</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=purchase_payments" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_payments" class='structure' title='Show structure'>purchase_payments</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=purchase_returns" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_returns" class='structure' title='Show structure'>purchase_returns</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=purchase_return_payments" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_return_payments" class='structure' title='Show structure'>purchase_return_payments</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=quotations" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=quotations" class='structure' title='Show structure'>quotations</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=quotation_items" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=quotation_items" class='structure' title='Show structure'>quotation_items</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=returns" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=returns" class='structure' title='Show structure'>returns</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=sales" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=sales" class='structure' title='Show structure'>sales</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=sale_items" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=sale_items" class='structure' title='Show structure'>sale_items</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=sale_item_codes" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=sale_item_codes" class='structure' title='Show structure'>sale_item_codes</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=scraped_products" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_products" class='structure' title='Show structure'>scraped_products</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=scraped_purchases" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_purchases" class='structure' title='Show structure'>scraped_purchases</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=scraped_purchase_items" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_purchase_items" class='structure' title='Show structure'>scraped_purchase_items</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=scraped_sales" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_sales" class='structure' title='Show structure'>scraped_sales</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=scraped_sale_items" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_sale_items" class='structure' title='Show structure'>scraped_sale_items</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=staff" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=staff" class='structure' title='Show structure'>staff</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=suppliers" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=suppliers" class='structure' title='Show structure'>suppliers</a>
+</ul>
+</div>
+<script nonce="ZDJkNzQyODA1MGJiY2NlN2FmN2EzNTI3NjBjOGI1NmY=">setupSubmitHighlight(document);</script>

@@ -1,0 +1,36 @@
+// INSTRUCTIONS FOR FIXING products.php
+//
+// 1. Open desktop_dist\www\modules\products\products.php
+// 
+// 2. Find lines 195-211 that look like this:
+//    <?php 
+//    if(isset($_POST["Btnsubbmit"])) {
+//      $productname = $_POST["product_name"];
+//      ... (more lines)
+//    }
+//    ?>
+//
+// 3. DELETE those lines (195-211)
+//
+// 4. At line 9 (right after the closing ?> tag), ADD these lines:
+//
+//    // Handle product addition
+//    if(isset($_POST["Btnsubbmit"])) {
+//        $productname = $_POST["product_name"];
+//        $category = $_POST["category"];
+//        $brand = $_POST['brand'];
+//        $stock = $_POST["stock"];
+//        $unit = $_POST["unit"];
+//        $status = $_POST["status"];
+//        $purchaseprice = $_POST["purchase_price"];
+//        $sellprice = $_POST["sell_price"];
+//        $profit = $_POST["profit"];
+//        $expirydate = $_POST["expiry_date"];
+//        $warrenty = $_POST["warrenty"];
+//        $supplier = $_POST["supplier"];
+//        $auth->add_product($productname, $category, $brand, $stock, $unit, $status, $purchaseprice, $sellprice, $profit, $expirydate, $supplier, $warrenty);
+//    }
+//
+// 5. Save the file
+//
+// This moves the form processing to the top so it executes before any HTML output

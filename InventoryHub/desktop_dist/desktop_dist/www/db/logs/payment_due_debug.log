@@ -1,0 +1,198 @@
+
+---
+Timestamp: 2025-12-03T14:58:42+01:00
+POST payment_due_date raw: NULL
+Normalized payment_due_date: NULL
+HasPaymentDueCol: true
+SQL: INSERT INTO sales (customer_id, customer_name, phone_no, total_amount, discount, paid_amount, payment_method, grand_total, payment_due_date, created_at) VALUES (:customer_id, :customer_name, :phone_no, :total_amount, :discount, :paid_amount, :payment_method, :grand_total, :payment_due_date, NOW())
+Params: array (
+  ':customer_id' => 10,
+  ':customer_name' => 'najeeb',
+  ':phone_no' => '32473289',
+  ':total_amount' => 13800.0,
+  ':discount' => 0.0,
+  ':paid_amount' => 13499.56,
+  ':payment_method' => 'Cash',
+  ':grand_total' => 13800.0,
+  ':payment_due_date' => NULL,
+)
+
+---
+Timestamp: 2025-12-03T15:00:52+01:00
+POST payment_due_date raw: '2006-03-12'
+Normalized payment_due_date: '2006-03-12'
+HasPaymentDueCol: true
+SQL: INSERT INTO sales (customer_id, customer_name, phone_no, total_amount, discount, paid_amount, payment_method, grand_total, payment_due_date, created_at) VALUES (:customer_id, :customer_name, :phone_no, :total_amount, :discount, :paid_amount, :payment_method, :grand_total, :payment_due_date, NOW())
+Params: array (
+  ':customer_id' => 9,
+  ':customer_name' => 'abulrehman',
+  ':phone_no' => '03476959576',
+  ':total_amount' => 13800.0,
+  ':discount' => 0.0,
+  ':paid_amount' => 0.0,
+  ':payment_method' => 'Cash',
+  ':grand_total' => 13800.0,
+  ':payment_due_date' => '2006-03-12',
+)
+
+---
+Timestamp: 2025-12-03T15:01:57+01:00
+POST payment_due_date raw: '2025-12-18'
+Normalized payment_due_date: '2025-12-18'
+HasPaymentDueCol: true
+SQL: INSERT INTO sales (customer_id, customer_name, phone_no, total_amount, discount, paid_amount, payment_method, grand_total, payment_due_date, created_at) VALUES (:customer_id, :customer_name, :phone_no, :total_amount, :discount, :paid_amount, :payment_method, :grand_total, :payment_due_date, NOW())
+Params: array (
+  ':customer_id' => 9,
+  ':customer_name' => 'abulrehman',
+  ':phone_no' => '03476959576',
+  ':total_amount' => 13800.0,
+  ':discount' => 0.0,
+  ':paid_amount' => 13499.85,
+  ':payment_method' => 'Cash',
+  ':grand_total' => 13800.0,
+  ':payment_due_date' => '2025-12-18',
+)
+
+---
+Timestamp: 2025-12-06T06:55:31+01:00
+POST payment_due_date raw: '2025-12-06'
+Normalized payment_due_date: '2025-12-06'
+HasPaymentDueCol: true
+SQL: INSERT INTO sales (customer_id, customer_name, phone_no, total_amount, discount, paid_amount, payment_method, grand_total, payment_due_date, created_at) VALUES (:customer_id, :customer_name, :phone_no, :total_amount, :discount, :paid_amount, :payment_method, :grand_total, :payment_due_date, NOW())
+Params: array (
+  ':customer_id' => NULL,
+  ':customer_name' => 'test',
+  ':phone_no' => '22',
+  ':total_amount' => 300.0,
+  ':discount' => 0.0,
+  ':paid_amount' => 300.0,
+  ':payment_method' => 'Cash',
+  ':grand_total' => 300.0,
+  ':payment_due_date' => '2025-12-06',
+)
+
+---
+Timestamp: 2025-12-07T09:10:36+01:00
+POST payment_due_date raw: '2025-12-07'
+Normalized payment_due_date: '2025-12-07'
+HasPaymentDueCol: true
+SQL: INSERT INTO sales (customer_id, customer_name, phone_no, total_amount, discount, paid_amount, payment_method, grand_total, payment_due_date, created_at) VALUES (:customer_id, :customer_name, :phone_no, :total_amount, :discount, :paid_amount, :payment_method, :grand_total, :payment_due_date, NOW())
+Params: array (
+  ':customer_id' => NULL,
+  ':customer_name' => 'test',
+  ':phone_no' => '21321',
+  ':total_amount' => 900.0,
+  ':discount' => 0.0,
+  ':paid_amount' => 600.0,
+  ':payment_method' => 'Cash',
+  ':grand_total' => 600.0,
+  ':payment_due_date' => '2025-12-07',
+)
+
+---
+Timestamp: 2025-12-07T10:36:41+01:00
+POST payment_due_date raw: '2025-12-07'
+Normalized payment_due_date: '2025-12-07'
+HasPaymentDueCol: true
+SQL: INSERT INTO sales (customer_id, customer_name, phone_no, total_amount, discount, paid_amount, payment_method, grand_total, payment_due_date, created_at) VALUES (:customer_id, :customer_name, :phone_no, :total_amount, :discount, :paid_amount, :payment_method, :grand_total, :payment_due_date, NOW())
+Params: array (
+  ':customer_id' => NULL,
+  ':customer_name' => 'Amir',
+  ':phone_no' => '0300000000',
+  ':total_amount' => 9000.0,
+  ':discount' => 0.0,
+  ':paid_amount' => 7200.0,
+  ':payment_method' => 'Cash',
+  ':grand_total' => 7200.0,
+  ':payment_due_date' => '2025-12-07',
+)
+
+---
+Timestamp: 2025-12-07T10:37:59+01:00
+POST payment_due_date raw: '2025-12-07'
+Normalized payment_due_date: '2025-12-07'
+HasPaymentDueCol: true
+SQL: INSERT INTO sales (customer_id, customer_name, phone_no, total_amount, discount, paid_amount, payment_method, grand_total, payment_due_date, created_at) VALUES (:customer_id, :customer_name, :phone_no, :total_amount, :discount, :paid_amount, :payment_method, :grand_total, :payment_due_date, NOW())
+Params: array (
+  ':customer_id' => NULL,
+  ':customer_name' => 'Amir',
+  ':phone_no' => '0300000000',
+  ':total_amount' => 9000.0,
+  ':discount' => 0.0,
+  ':paid_amount' => 7200.0,
+  ':payment_method' => 'Cash',
+  ':grand_total' => 7200.0,
+  ':payment_due_date' => '2025-12-07',
+)
+
+---
+Timestamp: 2025-12-08T12:10:30+01:00
+POST payment_due_date raw: ''
+Normalized payment_due_date: NULL
+HasPaymentDueCol: true
+SQL: INSERT INTO sales (customer_id, customer_name, phone_no, total_amount, discount, paid_amount, payment_method, grand_total, payment_due_date, created_at) VALUES (:customer_id, :customer_name, :phone_no, :total_amount, :discount, :paid_amount, :payment_method, :grand_total, :payment_due_date, NOW())
+Params: array (
+  ':customer_id' => 10,
+  ':customer_name' => 'Dawlance',
+  ':phone_no' => '00000000000',
+  ':total_amount' => 4500.0,
+  ':discount' => 0.0,
+  ':paid_amount' => 4500.0,
+  ':payment_method' => 'Cash',
+  ':grand_total' => 4500.0,
+  ':payment_due_date' => NULL,
+)
+
+---
+Timestamp: 2025-12-08T12:40:42+01:00
+POST payment_due_date raw: '2025-12-08'
+Normalized payment_due_date: '2025-12-08'
+HasPaymentDueCol: true
+SQL: INSERT INTO sales (customer_id, customer_name, phone_no, total_amount, discount, paid_amount, payment_method, grand_total, payment_due_date, created_at) VALUES (:customer_id, :customer_name, :phone_no, :total_amount, :discount, :paid_amount, :payment_method, :grand_total, :payment_due_date, NOW())
+Params: array (
+  ':customer_id' => NULL,
+  ':customer_name' => 'rert',
+  ':phone_no' => '5465',
+  ':total_amount' => 28000.0,
+  ':discount' => 0.0,
+  ':paid_amount' => 24000.0,
+  ':payment_method' => 'Cash',
+  ':grand_total' => 24000.0,
+  ':payment_due_date' => '2025-12-08',
+)
+
+---
+Timestamp: 2025-12-08T13:04:22+01:00
+POST payment_due_date raw: '2025-12-08'
+Normalized payment_due_date: '2025-12-08'
+HasPaymentDueCol: true
+SQL: INSERT INTO sales (customer_id, customer_name, phone_no, total_amount, discount, paid_amount, payment_method, grand_total, payment_due_date, created_at) VALUES (:customer_id, :customer_name, :phone_no, :total_amount, :discount, :paid_amount, :payment_method, :grand_total, :payment_due_date, NOW())
+Params: array (
+  ':customer_id' => NULL,
+  ':customer_name' => 'umer',
+  ':phone_no' => '5555',
+  ':total_amount' => 4500.0,
+  ':discount' => 500.0,
+  ':paid_amount' => 4000.0,
+  ':payment_method' => 'Cash',
+  ':grand_total' => 4000.0,
+  ':payment_due_date' => '2025-12-08',
+)
+
+---
+Timestamp: 2025-12-08T13:25:05+01:00
+POST payment_due_date raw: '2025-12-08'
+Normalized payment_due_date: '2025-12-08'
+HasPaymentDueCol: true
+SQL: INSERT INTO sales (customer_id, customer_name, phone_no, total_amount, discount, paid_amount, payment_method, grand_total, payment_due_date, created_at) VALUES (:customer_id, :customer_name, :phone_no, :total_amount, :discount, :paid_amount, :payment_method, :grand_total, :payment_due_date, NOW())
+Params: array (
+  ':customer_id' => NULL,
+  ':customer_name' => 'umer',
+  ':phone_no' => '555',
+  ':total_amount' => 4500.0,
+  ':discount' => 500.0,
+  ':paid_amount' => 3900.0,
+  ':payment_method' => 'Cash',
+  ':grand_total' => 3900.0,
+  ':payment_due_date' => '2025-12-08',
+)

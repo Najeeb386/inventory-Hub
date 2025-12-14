@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="robots" content="noindex">
+<title>Select: suppliers - 127.0.0.1:3307 - Adminer</title>
+<link rel="stylesheet" type="text/css" href="db_manager.php?file=default.css&amp;version=4.8.1">
+<script src='db_manager.php?file=functions.js&amp;version=4.8.1' nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ="></script>
+<link rel="shortcut icon" type="image/x-icon" href="db_manager.php?file=favicon.ico&amp;version=4.8.1">
+<link rel="apple-touch-icon" href="db_manager.php?file=favicon.ico&amp;version=4.8.1">
+
+<body class="ltr nojs">
+<script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">
+mixin(document.body, {onkeydown: bodyKeydown, onclick: bodyClick});
+document.body.className = document.body.className.replace(/ nojs/, ' js');
+var offlineMessage = 'You are offline.';
+var thousandsSeparator = ',';
+</script>
+
+<div id="help" class="jush-sql jsonly hidden"></div>
+<script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">mixin(qs('#help'), {onmouseover: function () { helpOpen = 1; }, onmouseout: helpMouseout});</script>
+
+<div id="content">
+<p id="breadcrumb"><a href="db_manager.php?server=127.0.0.1%3A3307">MySQL</a> &raquo; <a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root' accesskey='1' title='Alt+Shift+1'>127.0.0.1:3307</a> &raquo; <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal">japansolarfinal</a> &raquo; Select: suppliers
+<h2>Select: suppliers</h2>
+<div id='ajaxstatus' class='jsonly hidden'></div>
+<div class='message'>4 items have been affected. <span class='time'>16:16:53</span> <a href='#sql-18' class='toggle'>SQL command</a>
+<div id='sql-18' class='hidden'><pre><code class='jush-sql'>DELETE FROM `suppliers`;</code></pre> <span class='time'>(0.005 s)</span><p><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;sql=&amp;history=17">Edit</a></div></div><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">messagesPrint();</script>
+<p class="links"> <a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=suppliers' class='active '>Select data</a> <a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=suppliers'>Show structure</a> <a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;create=suppliers'>Alter table</a> <a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;edit=suppliers'>New item</a>
+<form action='' id='form'>
+<div style='display: none;'><input type="hidden" name="server" value="127.0.0.1:3307"><input type="hidden" name="username" value="root"><input type="hidden" name="db" value="japansolarfinal"><input type="hidden" name="select" value="suppliers"></div>
+<fieldset><legend><a href='#fieldset-select'>Select</a><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">qsl('a').onclick = partial(toggle, 'fieldset-select');</script></legend><div id='fieldset-select' class='hidden'>
+<div><select name='columns[0][fun]'><option><optgroup label="Functions"><option>char_length<option>date<option>from_unixtime<option>lower<option>round<option>floor<option>ceil<option>sec_to_time<option>time_to_sec<option>upper</optgroup><optgroup label="Aggregation"><option>avg<option>count<option>count distinct<option>group_concat<option>max<option>min<option>sum</optgroup></select><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">mixin(qsl('select, input'), {onmouseover: function (event) { helpMouseover.call(this, event, getTarget(event).value && getTarget(event).value.replace(/ |$/, '(') + ')', 1) }, onmouseout: helpMouseout});</script><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">qsl('select').onchange = function () { helpClose(); qsl('select, input', this.parentNode).onchange(); };</script>(<select name='columns[0][col]'><option value=''><option value="id">id<option value="name">name<option value="type">type<option value="contact_no">contact_no<option value="email">email<option value="status">status<option value="address">address<option value="created_at">created_at</select><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">qsl('select').onchange = selectAddRow;</script>)</div>
+</div></fieldset>
+<fieldset><legend><a href='#fieldset-search'>Search</a><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">qsl('a').onclick = partial(toggle, 'fieldset-search');</script></legend><div id='fieldset-search' class='hidden'>
+<div><select name='where[0][col]'><option value=''>(anywhere)<option value="id">id<option value="name">name<option value="type">type<option value="contact_no">contact_no<option value="email">email<option value="status">status<option value="address">address<option value="created_at">created_at</select><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">qsl('select').onchange = selectAddRow;</script><select name='where[0][op]'><option>=<option>&lt;<option>&gt;<option>&lt;=<option>&gt;=<option>!=<option>LIKE<option>LIKE %%<option>REGEXP<option>IN<option>FIND_IN_SET<option>IS NULL<option>NOT LIKE<option>NOT REGEXP<option>NOT IN<option>IS NOT NULL<option>SQL</select><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">qsl('select').onchange = function () { this.parentNode.firstChild.onchange(); };</script><input type='search' name='where[0][val]' value=''><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">mixin(qsl('input'), {oninput: function () { this.parentNode.firstChild.onchange(); }, onkeydown: selectSearchKeydown, onsearch: selectSearchSearch});</script></div>
+</div></fieldset>
+<fieldset><legend><a href='#fieldset-sort'>Sort</a><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">qsl('a').onclick = partial(toggle, 'fieldset-sort');</script></legend><div id='fieldset-sort' class='hidden'>
+<div><select name='order[0]'><option value=''><option value="id">id<option value="name">name<option value="type">type<option value="contact_no">contact_no<option value="email">email<option value="status">status<option value="address">address<option value="created_at">created_at</select><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">qsl('select').onchange = selectAddRow;</script><label><input type='checkbox' name='desc[0]' value='1'>descending</label></div>
+</div></fieldset>
+<fieldset><legend>Limit</legend><div><input type='number' name='limit' class='size' value='50'><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">qsl('input').oninput = selectFieldChange;</script></div></fieldset>
+<fieldset><legend>Text length</legend><div><input type='number' name='text_length' class='size' value='100'></div></fieldset>
+<fieldset><legend>Action</legend><div><input type='submit' value='Select'> <span id='noindex' title='Full table scan'></span><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">
+var indexColumns = {
+	"id": null
+}
+;
+selectFieldChange.call(qs('#form')['select']);
+</script>
+</div></fieldset>
+</form>
+<p><code class='jush-sql'>SELECT * FROM `suppliers` LIMIT 50</code> <span class='time'>(0.001 s)</span> <a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;sql=SELECT+%2A%0AFROM+%60suppliers%60%0ALIMIT+50'>Edit</a></p>
+<form action='' method='post' enctype='multipart/form-data'>
+<p class='message'>No rows.
+<div class='footer'><div>
+</div></div>
+<div><a href='#import'>Import</a><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">qsl('a').onclick = partial(toggle, 'import');</script><span id='import' class='hidden'>: <input type='file' name='csv_file'> <select name='separator'><option value="csv">CSV,<option value="csv;">CSV;<option value="tsv">TSV</select> <input type='submit' name='import' value='Import'></span></div><input type='hidden' name='token' value='235385:88686'>
+</form>
+<script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">tableCheck();</script>
+</div>
+
+<form action='' method='post'>
+<div id='lang'>Language: <select name='lang'><option value="en" selected>English<option value="ar">العربية<option value="bg">Български<option value="bn">বাংলা<option value="bs">Bosanski<option value="ca">Català<option value="cs">Čeština<option value="da">Dansk<option value="de">Deutsch<option value="el">Ελληνικά<option value="es">Español<option value="et">Eesti<option value="fa">فارسی<option value="fi">Suomi<option value="fr">Français<option value="gl">Galego<option value="he">עברית<option value="hu">Magyar<option value="id">Bahasa Indonesia<option value="it">Italiano<option value="ja">日本語<option value="ka">ქართული<option value="ko">한국어<option value="lt">Lietuvių<option value="ms">Bahasa Melayu<option value="nl">Nederlands<option value="no">Norsk<option value="pl">Polski<option value="pt">Português<option value="pt-br">Português (Brazil)<option value="ro">Limba Română<option value="ru">Русский<option value="sk">Slovenčina<option value="sl">Slovenski<option value="sr">Српски<option value="sv">Svenska<option value="ta">த‌மிழ்<option value="th">ภาษาไทย<option value="tr">Türkçe<option value="uk">Українська<option value="vi">Tiếng Việt<option value="zh">简体中文<option value="zh-tw">繁體中文</select><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">qsl('select').onchange = function () { this.form.submit(); };</script> <input type='submit' value='Use' class='hidden'>
+<input type='hidden' name='token' value='592788:771715'>
+</div>
+</form>
+<form action="" method="post">
+<p class="logout">
+<input type="submit" name="logout" value="Logout" id="logout">
+<input type="hidden" name="token" value="235385:88686">
+</p>
+</form>
+<div id="menu">
+<h1>
+<a href='https://www.adminer.org/' target="_blank" rel="noreferrer noopener" id='h1'>Adminer</a> <span class="version">4.8.1</span>
+<a href="https://www.adminer.org/#download" target="_blank" rel="noreferrer noopener" id="version">5.4.1</a>
+</h1>
+<script src='db_manager.php?file=jush.js&amp;version=4.8.1' nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ="></script>
+<script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">
+var jushLinks = { sql: [ 'db_manager.php?server=127.0.0.1%3A3307&username=root&db=japansolarfinal&table=$&', /\b(admin|category|claims|claim_items|ledger|products|purchases|purchase_items|purchase_old|purchase_payments|purchase_returns|purchase_return_payments|quotations|quotation_items|returns|sales|sale_items|sale_item_codes|scraped_products|scraped_purchases|scraped_purchase_items|scraped_sales|scraped_sale_items|staff|suppliers)\b/g ] };
+jushLinks.bac = jushLinks.sql;
+jushLinks.bra = jushLinks.sql;
+jushLinks.sqlite_quo = jushLinks.sql;
+jushLinks.mssql_bra = jushLinks.sql;
+bodyLoad('5.5', true);
+</script>
+<form action="">
+<p id="dbs">
+<input type="hidden" name="server" value="127.0.0.1:3307"><input type="hidden" name="username" value="root"><span title='database'>DB</span>: <select name='db'><option value=""><option>information_schema<option selected>japansolarfinal<option>mysql<option>performance_schema<option>phpmyadmin<option>test</select><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">mixin(qsl('select'), {onmousedown: dbMouseDown, onchange: dbChange});</script>
+<input type='submit' value='Use' class='hidden'>
+</p></form>
+<p class='links'><a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;sql='>SQL command</a>
+<a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;import='>Import</a>
+<a href='db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;dump=suppliers' id='dump'>Export</a>
+<a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;create=">Create table</a>
+<ul id='tables'><script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">mixin(qs('#tables'), {onmouseover: menuOver, onmouseout: menuOut});</script>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=admin" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=admin" class='structure' title='Show structure'>admin</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=category" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=category" class='structure' title='Show structure'>category</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=claims" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=claims" class='structure' title='Show structure'>claims</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=claim_items" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=claim_items" class='structure' title='Show structure'>claim_items</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=ledger" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=ledger" class='structure' title='Show structure'>ledger</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=products" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=products" class='structure' title='Show structure'>products</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=purchases" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchases" class='structure' title='Show structure'>purchases</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=purchase_items" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_items" class='structure' title='Show structure'>purchase_items</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=purchase_old" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_old" class='structure' title='Show structure'>purchase_old</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=purchase_payments" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_payments" class='structure' title='Show structure'>purchase_payments</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=purchase_returns" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_returns" class='structure' title='Show structure'>purchase_returns</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=purchase_return_payments" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=purchase_return_payments" class='structure' title='Show structure'>purchase_return_payments</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=quotations" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=quotations" class='structure' title='Show structure'>quotations</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=quotation_items" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=quotation_items" class='structure' title='Show structure'>quotation_items</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=returns" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=returns" class='structure' title='Show structure'>returns</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=sales" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=sales" class='structure' title='Show structure'>sales</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=sale_items" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=sale_items" class='structure' title='Show structure'>sale_items</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=sale_item_codes" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=sale_item_codes" class='structure' title='Show structure'>sale_item_codes</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=scraped_products" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_products" class='structure' title='Show structure'>scraped_products</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=scraped_purchases" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_purchases" class='structure' title='Show structure'>scraped_purchases</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=scraped_purchase_items" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_purchase_items" class='structure' title='Show structure'>scraped_purchase_items</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=scraped_sales" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_sales" class='structure' title='Show structure'>scraped_sales</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=scraped_sale_items" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=scraped_sale_items" class='structure' title='Show structure'>scraped_sale_items</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=staff" class='select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=staff" class='structure' title='Show structure'>staff</a>
+<li><a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;select=suppliers" class='active select' title='Select data'>select</a> <a href="db_manager.php?server=127.0.0.1%3A3307&amp;username=root&amp;db=japansolarfinal&amp;table=suppliers" class='structure' title='Show structure'>suppliers</a>
+</ul>
+</div>
+<script nonce="NWZmOWQ3NGVjNDQ1ODRlZGM5MDc4ZGI1ZDQzMGEwOGQ=">setupSubmitHighlight(document);</script>
